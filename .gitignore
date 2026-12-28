@@ -1,0 +1,7 @@
+lazy-lock.json
+.DS_Store
+.mypy_cache/
+node_modules/
+*.swp
+.env.local
+.cache/
