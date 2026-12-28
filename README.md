@@ -1,0 +1,1 @@
+Connects to a local Neovim unix socket to inspect macro registers across ssh tunnels and writes UTC-timestamped NDJSON events.
